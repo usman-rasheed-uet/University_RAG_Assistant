@@ -1,0 +1,33 @@
+riverside-rag-assistant/
+│
+├── .env.example               # Template for environment variables (no real keys!)
+├── .gitignore                 # IMPORTANT: Tells git to ignore .venv, .env, and chroma DB
+├── README.md                  # Main documentation (setup, run instructions, architecture)
+├── requirements.txt           # All Python dependencies
+├── metadata.csv               # The 27-document metadata tracking file
+├── eval_set_v2.json           # Your 60-question evaluation dataset
+├── lc_lab.py                  # Shared helper functions
+├── rag_lab.py                 # Azure/Provider adapter
+├── api.py                     # FastAPI backend (from Notebook 06)
+├── streamlit_app.py           # Streamlit frontend (from Notebook 06)
+│
+├── data/                      # The raw data files
+│   ├── docs/                  # 27 original documents (PDF, MD, CSV, TXT)
+│   └── untrusted/             # supplier_terms_INJECTION.txt
+│   # Note: Do NOT commit the data/chroma/ or data/processed/ folders. 
+│   # We want the grader to run the notebooks to generate them.
+│
+├── notebooks/                 # The 6 project notebooks
+│   ├── 01_ingestion_chunking.ipynb
+│   ├── 02_embeddings_chroma.ipynb
+│   ├── 03_retrieval_hybrid.ipynb
+│   ├── 04_generation_citations.ipynb
+│   ├── 05_evaluation.ipynb
+│   └── 06_serving_fastapi.ipynb
+│
+├── report/                    # Required Deliverables for grading
+│   ├── evaluation_report.pdf  # Or .md (Chunking comparison, metrics, failure analysis)
+│   ├── figures/               # Saved plots (chunk_comparison.png, latency.png)
+│   └── screenshots/           # API /docs, Streamlit UI, /metrics output screenshots
+│
+└── demo_video.mp4             # (Optional) A short 2-3 minute video showing the app working

@@ -1,0 +1,17 @@
+# Environments
+.venv/
+.venv314/
+env/
+
+# Secrets
+.env
+
+# Databases & Caches
+data/chroma/
+data/processed/
+__pycache__/
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
