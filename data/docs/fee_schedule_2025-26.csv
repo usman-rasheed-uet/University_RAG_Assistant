@@ -1,0 +1,7 @@
+program,residency,tuition_per_year_usd,student_services_fee_usd,technology_fee_usd,health_insurance_usd,room_board_usd
+Undergraduate,In-state,12600,850,450,1800,11400
+Undergraduate,Out-of-state,23100,850,450,1800,11400
+Undergraduate,International,28000,850,450,1800,11400
+Graduate,In-state,15700,850,450,1800,0
+Graduate,Out-of-state,25200,850,450,1800,0
+Graduate,International,30000,850,450,1800,0

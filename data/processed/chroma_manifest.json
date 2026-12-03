@@ -1,0 +1,9 @@
+{
+  "collection": "riverside_chunks_text-embedding-3-small",
+  "embedding_model": "text-embedding-3-small",
+  "provider": "azure",
+  "chunk_count": 114,
+  "chunk_config": "A (size=300, overlap=50)",
+  "last_updated": "2026-12-04T00:16:26",
+  "path": "D:\\module_6_project\\data\\chroma"
+}
