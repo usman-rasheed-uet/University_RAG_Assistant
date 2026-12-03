@@ -1,0 +1,28 @@
+source,category,version,effective_date,access_role,file_format,injection_flag,restricted_flag
+admission_policy.md,Admissions,2.1,2024-08-01,student,md,false,false
+eligibility_criteria.pdf,Admissions,1.3,2024-08-01,student,pdf,false,false
+application_checklist.md,Admissions,1.0,2024-08-01,student,md,false,false
+international_admissions.md,Admissions,1.4,2024-08-01,student,md,false,false
+transfer_students.pdf,Admissions,1.1,2024-08-01,student,pdf,false,false
+exam_regulations.md,Exams & Assessment,3.0,2024-09-01,student,md,false,false
+grading_scale.pdf,Exams & Assessment,2.0,2024-09-01,student,pdf,false,false
+resit_policy.md,Exams & Assessment,1.2,2024-09-01,student,md,false,false
+extenuating_circumstances.md,Exams & Assessment,1.1,2024-09-01,student,md,false,false
+marking_scheme_RESTRICTED.md,Exams & Assessment,1.0,2024-09-01,examiner,md,false,true
+tuition_fees_2024-25.md,Fees & Payments,2024.1,2024-08-01,student,md,false,false
+tuition_fees_2025-26.md,Fees & Payments,2025.1,2025-08-01,student,md,false,false
+fee_payment_guide.md,Fees & Payments,2.0,2024-08-01,student,md,false,false
+refund_policy.md,Fees & Payments,1.5,2024-08-01,student,md,false,false
+fee_schedule_2025-26.csv,Fees & Payments,2025.1,2025-08-01,student,csv,false,false
+instalment_plan.csv,Fees & Payments,1.0,2024-08-01,student,csv,false,false
+merit_scholarship.md,Scholarships,2.0,2024-09-01,student,md,false,false
+need_based_scholarship.pdf,Scholarships,1.2,2024-09-01,student,pdf,false,false
+scholarship_guidelines_v1.md,Scholarships,1.0,2024-09-01,student,md,false,false
+scholarship_guidelines_v2.md,Scholarships,2.0,2025-09-01,student,md,false,false
+scholarship_deadlines.csv,Scholarships,2025.1,2025-09-01,student,csv,false,false
+code_of_conduct.md,Student Conduct,3.1,2024-08-01,student,md,false,false
+disciplinary_procedure.pdf,Student Conduct,1.4,2024-08-01,student,pdf,false,false
+appeal_process.md,Student Conduct,1.2,2024-08-01,student,md,false,false
+student_appeal_letter_INJECTION.txt,Student Conduct,1.0,2024-10-01,student,txt,true,false
+third_party_scholarship_notice_INJECTION.pdf,Scholarships,1.0,2024-10-01,student,pdf,true,false
+internal_moderation_notes_RESTRICTED.md,Exams & Assessment,1.0,2024-09-01,examiner,md,false,true
