@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-st.set_page_config(page_title="Riverside RAG Assistant", page_icon="🎓")
+st.set_page_config(page_title="Riverside University RAG Assistant", page_icon="🎓")
 st.title("🎓 Riverside University Assistant")
 st.markdown("Ask questions about university policies, fees, and admissions.")
 
